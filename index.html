@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flexbox</title>
+  <style>
+    body {
+      background: #2f3243;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: white;
+    }
+
+    /* Верхние кнопки */
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 20px 0;
+    }
+
+    .btn {
+      background: red;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 25px;
+      font-weight: bold;
+    }
+
+    /* Контейнер картинок */
+    .images {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      margin: 20px 0;
+    }
+
+    .images img {
+      width: 300px;
+      height: auto;
+      border: 3px solid orange;
+    }
+
+    /* Заголовок */
+    .center-box {
+      background: black;
+      color: white;
+      font-weight: bold;
+      padding: 15px 30px;
+      border-radius: 20px;
+      margin: 30px auto;
+      width: fit-content;
+    }
+
+    /* Блоки текста */
+    .text-boxes {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 30px;
+    }
+
+    .text {
+      background: red;
+      border-radius: 30px;
+      padding: 15px;
+      width: 300px;
+    }
+
+    .text p {
+      background: lime;
+      padding: 10px;
+      color: black;
+      font-size: 14px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Кнопки -->
+  <div class="buttons">
+    <div class="btn">Display:flex;</div>
+    <div class="btn">Display:none;</div>
+    <div class="btn">Display:block;</div>
+    <div class="btn">Display:inline;</div>
+  </div>
+
+  <!-- Картинки -->
+  <div class="images">
+    <img src="./rasm.avif" alt="Flexbox">
+    <img src="https://i.ytimg.com/vi/jV8B24rSN5o/maxresdefault.jpg" alt="Flexbox">
+  </div>
+
+  <!-- Центр -->
+  <div class="center-box">FlexBox</div>
+
+  <!-- Тексты -->
+  <div class="text-boxes">
+    <div class="text">
+      <p>CSS Flexbox — это технология для создания сложных гибких макетов за счёт правильного размещения элементов на странице.</p>
+    </div>
+    <div class="text">
+      <p>Flexbox, web-dizayn jarayonini sodda qiladi va elementlarni dinamik tarzda joylashuvini boshqarishga yordam beradi. Bu esa web sayt yoki ilovalarning yaratilishi va ularga moslashtirilishi jarayonini yengillashtiradi.</p>
+    </div>
+  </div>
+
+</body>
+</html>
